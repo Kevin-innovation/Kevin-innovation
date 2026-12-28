@@ -10,34 +10,20 @@ AI·소프트웨어·게임 현장에서 10년 넘게 일했고, LLM을 제품�
 
 <table>
   <tr>
-    <td colspan="2">
-      <a href="https://flight-sim-xi.vercel.app"><img src="./assets/flight-sim.jpg" width="100%" alt="SKYWARD: IRON HORIZON 플레이 화면" /></a>
-      <br><b><a href="https://github.com/Kevin-innovation/flight-sim">flight-sim</a></b> — 브라우저 3D 공중전. Three.js · PBR 에셋 · 도그파이트 AI
-    </td>
+    <td width="50%"><a href="https://flight-sim-xi.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-flight-sim-light.svg" /><img src="./assets/card-flight-sim-dark.svg" width="100%" alt="flight-sim" /></picture></a></td>
+    <td width="50%"><a href="https://inthe-world.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-inthe-world-light.svg" /><img src="./assets/card-inthe-world-dark.svg" width="100%" alt="inthe-world" /></picture></a></td>
   </tr>
   <tr>
-    <td width="50%">
-      <a href="https://inthe-world.vercel.app"><img src="./assets/inthe-world.jpg" width="100%" alt="SimulAI 시작 화면" /></a>
-      <br><b><a href="https://github.com/Kevin-innovation/inthe-world">inthe-world</a></b> — 방치형 국가 시뮬
-    </td>
-    <td width="50%">
-      <a href="https://ticket2ride.vercel.app"><img src="./assets/ticket2ride.jpg" width="100%" alt="Railbound 시작 화면" /></a>
-      <br><b><a href="https://github.com/Kevin-innovation/ticket2ride">ticket2ride</a></b> — 온라인 철도 보드게임
-    </td>
+    <td width="50%"><a href="https://ticket2ride.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-ticket2ride-light.svg" /><img src="./assets/card-ticket2ride-dark.svg" width="100%" alt="ticket2ride" /></picture></a></td>
+    <td width="50%"><a href="https://apt-jump-wine.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-apt-jump-light.svg" /><img src="./assets/card-apt-jump-dark.svg" width="100%" alt="apt-jump" /></picture></a></td>
   </tr>
   <tr>
-    <td width="50%">
-      <a href="https://apt-jump-wine.vercel.app"><img src="./assets/apt-jump.jpg" width="100%" alt="아파트 점프 시작 화면" /></a>
-      <br><b><a href="https://github.com/Kevin-innovation/apt-jump">apt-jump</a></b> — 픽셀 옥상 달리기 · 주간 랭킹
-    </td>
-    <td width="50%">
-      <a href="https://chess-review-pink.vercel.app"><img src="./assets/chess_review.jpg" width="100%" alt="Chess Review 분석 화면" /></a>
-      <br><b><a href="https://github.com/Kevin-innovation/chess_review">chess_review</a></b> — Stockfish 기보 분석
-    </td>
+    <td width="50%"><a href="https://chess-review-pink.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-chess_review-light.svg" /><img src="./assets/card-chess_review-dark.svg" width="100%" alt="chess_review" /></picture></a></td>
+    <td width="50%"><a href="https://github.com/Kevin-innovation/EVADE"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-EVADE-light.svg" /><img src="./assets/card-EVADE-dark.svg" width="100%" alt="EVADE" /></picture></a></td>
   </tr>
 </table>
 
-<sub>더 보기 · [EVADE](https://github.com/Kevin-innovation/EVADE) 웨이브 생존 로그라이크 · [spin-sphere](https://github.com/Kevin-innovation/spin-sphere) 문자로 그린 3D 구 · [magnetic_simulator](https://github.com/Kevin-innovation/magnetic_simulator) 자석·철가루 시뮬 · [no-smartphone](https://github.com/Kevin-innovation/no-smartphone) 스크린타임 디톡스</sub>
+<sub>카드를 누르면 데모가 열립니다 · 더 보기 [spin-sphere](https://github.com/Kevin-innovation/spin-sphere) · [magnetic_simulator](https://github.com/Kevin-innovation/magnetic_simulator) · [no-smartphone](https://github.com/Kevin-innovation/no-smartphone)</sub>
 
 ## Recently pushed
 
