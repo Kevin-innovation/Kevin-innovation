@@ -11,7 +11,7 @@ while IFS=$'\t' read -r name url home; do
   [ -n "$date" ] && printf '%s\t%s\t%s\t%s\n' "$date" "$name" "$url" "$home"
 done | sort -r | head -5)
 list=$(while IFS=$'\t' read -r date name url home; do
-  line="- [$name]($url)"; [ -n "$home" ] && line="$line · [데모]($home)"
-  echo "$line <sub>$date</sub>"
+  line="- [$name]($url)"
+  echo "$line, $date"
 done <<< "$rows")
 LIST="$list" perl -0pi -e 's/(<!-- RECENT:START -->\n).*?(<!-- RECENT:END -->)/$1$ENV{LIST}\n$2/s' README.md
