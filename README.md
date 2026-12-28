@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img src="./assets/header-dark.svg" width="100%" alt="Kevin. 아이디어를 실제로 돌아가는 제품으로 만듭니다." />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/name-light.svg" />
+  <img src="./assets/name-dark.svg" width="100%" alt="Kevin. 아이디어를 실제로 돌아가는 제품으로 만듭니다." />
 </picture>
 
 AI, 소프트웨어, 게임 일을 10년 넘게 해 왔습니다. LLM을 제품에 붙여 실제 사용자에게 내놓는 일을 좋아하고, 요즘은 Three.js로 브라우저에서 바로 도는 3D 게임을 만듭니다.
