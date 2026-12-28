@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,100:6A5ACD&height=160&section=header&text=Kevin%20Innovation&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=AI%20%C2%B7%20Software%20%C2%B7%20Game%20%C2%B7%20Education&descSize=14&descAlignY=60&descColor=C4C8D4" width="100%" alt="Kevin Innovation"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,100:6A5ACD&height=160&section=header&text=Kevin%20Innovation&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=AI%20%C2%B7%20Software%20%C2%B7%20Game&descSize=14&descAlignY=60&descColor=C4C8D4" width="100%" alt="Kevin Innovation"/>
 
-<a href="https://github.com/Kevin-innovation"><img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=700&size=26&duration=2800&pause=1400&color=6A5ACD&center=true&vCenter=true&width=560&height=56&lines=%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%A5%BC%20%EC%8B%A4%EC%A0%9C%EB%A1%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EB%8A%94%20%EC%A0%9C%ED%92%88%EC%9C%BC%EB%A1%9C;AI%20%C2%B7%20%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%20%C2%B7%20%EA%B2%8C%EC%9E%84%20%C2%B7%20%EA%B5%90%EC%9C%A1;Smooth%20waters%20run%20deep." alt="아이디어를 실제로 돌아가는 제품으로" /></a>
+<a href="https://github.com/Kevin-innovation"><img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=700&size=26&duration=2800&pause=1400&color=6A5ACD&center=true&vCenter=true&width=560&height=56&lines=%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%A5%BC%20%EC%8B%A4%EC%A0%9C%EB%A1%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EB%8A%94%20%EC%A0%9C%ED%92%88%EC%9C%BC%EB%A1%9C;AI%20%C2%B7%20%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%20%C2%B7%20%EA%B2%8C%EC%9E%84;Smooth%20waters%20run%20deep." alt="아이디어를 실제로 돌아가는 제품으로" /></a>
 
 <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@17.0.3/assets/svg/1f1f0-1f1f7.svg" height="20" alt="대한민국" />&nbsp; **South Korea**
 
-<img src="https://img.shields.io/badge/Now_building-Coding_Edu_Platform-6A5ACD?style=flat-square" alt="Now building coding education platform" /> <img src="https://img.shields.io/badge/Focus-AI_×_Education-3B5BDB?style=flat-square" alt="Focus AI × Education" /> <img src="https://img.shields.io/badge/Open_to-Collaboration-2EA043?style=flat-square" alt="Open to collaboration" />
+<img src="https://img.shields.io/badge/Focus-AI_×_Product-3B5BDB?style=flat-square" alt="Focus AI × Product" /> <img src="https://img.shields.io/badge/Open_to-Collaboration-2EA043?style=flat-square" alt="Open to collaboration" />
 
 </div>
 
@@ -16,46 +16,23 @@
 
 AI·소프트웨어·게임 현장 10년+  
 LLM을 제품에 붙여 끝까지 배포  
-지금은 코딩 교육 도구를 만듭니다
-
-<br/>
-
-## Now building
-
-### 코딩 교육 플랫폼
-
-학생들이 매일 쓰는 코딩 학습 플랫폼
-
-- 브라우저 IDE · 자동 채점
-- 실시간 튜터링 · 학습 분석
-- 학부모 문자 AI · 운영 도구
-- Next.js + Convex · 커밋 2,300개
+웹 · 게임 · AI 도구를 만듭니다
 
 <br/>
 
 ## Projects
 
-<sub>공개 저장소 48개 중 일부</sub>
+**시뮬레이션 · 그래픽**
 
-**교육 · 시뮬레이션**
-
-- **[VSR](https://github.com/Kevin-innovation/virtual_science_room-VSR)** · [데모](https://virtual-science-room-vsr.vercel.app)  
-  1인칭 3D 가상 과학실
-- **[esp32-div2](https://github.com/Kevin-innovation/esp32-div2)** · [데모](https://esp32-div2.vercel.app)  
-  ESP32-DIV 입문 실험
 - **[spin-sphere](https://github.com/Kevin-innovation/spin-sphere)**  
   문자로 그린 회전 3D 구
-- **[py-algo](https://github.com/Kevin-innovation/py-algo)** · [데모](https://py-algo.vercel.app)  
-  파이썬 알고리즘 시각화
-- **[jupyter-lecture](https://github.com/Kevin-innovation/jupyter-lecture)**  
-  Colab 파이썬 강의
 - **[magnetic_simulator](https://github.com/Kevin-innovation/magnetic_simulator)**  
   3D 자석·철가루 시뮬
 
 **게임**
 
-- **[metro-dash](https://github.com/Kevin-innovation/metro-dash)** · [데모](https://metro-dash-gold.vercel.app)  
-  3레인 엔들리스 러너
+- **[flight-sim](https://github.com/Kevin-innovation/flight-sim)** · [데모](https://flight-sim-xi.vercel.app)  
+  브라우저 3D 공중전
 - **[inthe-world](https://github.com/Kevin-innovation/inthe-world)** · [데모](https://inthe-world.vercel.app)  
   방치형 국가 시뮬
 - **[ticket2ride](https://github.com/Kevin-innovation/ticket2ride)** · [데모](https://ticket2ride.vercel.app)  
@@ -71,10 +48,6 @@ LLM을 제품에 붙여 끝까지 배포
   Stockfish 기보 분석
 - **[no-smartphone](https://github.com/Kevin-innovation/no-smartphone)**  
   스크린타임 디톡스 앱
-- **[shader-temp](https://github.com/Kevin-innovation/shader-temp)** · [데모](https://shader-temp.vercel.app)  
-  웹 셰이더 템플릿
-- **[TSL8 Tesla Guide](https://github.com/Kevin-innovation/TSL8-Tesla-chip-guide-by-Korean)** · [데모](https://tsl-8-tesla-chip-guide-by-korean.vercel.app)  
-  한국어 Tesla 칩 가이드
 
 <p align="right"><a href="https://github.com/Kevin-innovation?tab=repositories">전체 저장소 보기 →</a></p>
 
@@ -111,7 +84,7 @@ LLM을 제품에 붙여 끝까지 배포
 
 <div align="center">
 
-AI 연동 · 웹 · 게임 · 교육 도구  
+AI 연동 · 웹 · 게임  
 의뢰와 협업 모두 환영합니다
 
 [![Blog](https://img.shields.io/badge/Blog-Data_D-191919?style=flat-square&logo=blogger&logoColor=white)](https://datad.tistory.com/)
