@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="Kevin — 아이디어를 실제로 돌아가는 제품으로">
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#f3f4f6" stroke-width="1"/></pattern>
+    <linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#6a5acd"/><stop offset="1" stop-color="#0969da"/></linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.6"><stop offset="0" stop-color="#0969da" stop-opacity="0.22"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="960" height="240" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="960" height="240" fill="#ffffff"/>
+    <rect width="960" height="240" fill="url(#g)"/>
+    <rect width="960" height="240" fill="url(#glow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="959" height="239" rx="15.5" fill="none" stroke="#d0d7de"/>
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+    <text x="56" y="66" fill="#656d76" font-size="13" font-weight="600" letter-spacing="3">AI · WEB · GAME — SOUTH KOREA</text>
+    <text x="52" y="142" fill="#1f2328" font-size="72" font-weight="800" letter-spacing="-2">Kevin</text>
+    <rect x="56" y="162" width="64" height="4" rx="2" fill="url(#a)"/>
+    <text x="56" y="198" fill="#1f2328" font-size="20" font-weight="600">아이디어를 실제로 돌아가는 제품으로.</text>
+  </g>
+  <g transform="translate(700 64)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#656d76">
+    <text y="0">$ whoami</text>
+    <text y="26" fill="#1f2328">builder · 10y+</text>
+    <text y="58">$ ship --to prod</text>
+    <text y="84" fill="#1f2328">LLM → product ✓</text>
+    <text y="116">$ now</text>
+    <text y="142" fill="#1f2328">three.js games</text>
+  </g>
+</svg>
