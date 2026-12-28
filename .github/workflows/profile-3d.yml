@@ -12,11 +12,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Update recently pushed list
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash .github/update-recent.sh ${{ github.repository_owner }}
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add profile-3d-contrib
-          if git commit -m "chore: update 3d contribution graph"; then
+          git add profile-3d-contrib README.md
+          if git commit -m "chore: update profile graph and recent list"; then
             git push
           fi
